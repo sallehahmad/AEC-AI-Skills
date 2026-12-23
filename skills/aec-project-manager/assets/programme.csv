@@ -1,0 +1,3 @@
+id,zone,discipline,activity,owner,predecessors,calendar,baseline_start,baseline_finish,actual_start,actual_finish,forecast_start,forecast_finish,remaining_qty,unit,daily_output,crew,weight_pct,acceptance,evidence,constraint,clear_by
+D1,Pump room,M&E,Release openings,Design lead,,Mon-Fri,2027-01-11,2027-01-14,2027-01-11,,2027-01-11,2027-01-18,1,opening,1,Design A,20,Signed clearance,Coordination log,Vendor confirmation,2027-01-18
+C1,Pump room,C&S,Install sleeves,Site lead,D1,Mon-Fri,2027-01-15,2027-01-18,,,2027-01-19,2027-01-20,8,sleeve,4,Civil A,80,Inspection accepted,,Drawing release,2027-01-18

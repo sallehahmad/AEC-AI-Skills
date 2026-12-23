@@ -1,6 +1,6 @@
 # AEC AI Skills
 
-Ten independent workflows for architecture, engineering and construction. Each folder contains instructions for an AI agent. The register checker also runs locally with Python 3.10 or later.
+Eleven independent workflows for architecture, engineering and construction. Each folder contains instructions for an AI agent. The S-curve generator and register checker also run locally with Python 3.10 or later.
 
 ## Quick start
 
@@ -9,6 +9,8 @@ Copy one folder from skills into the agent's skills directory, or ask the agent 
 Try this with invented data. Ask the document controller to compare two rows with the same drawing number and revision but different titles. Expect a conflict and a hold on both rows.
 
 ## Choose a workflow
+
+- [aec-project-manager](skills/aec-project-manager/SKILL.md) - Build work programmes, two-week lookaheads, recovery options, S-curves, cost forecasts and client reports.
 
 - [aec-document-controller](skills/aec-document-controller/SKILL.md) - Prepare drawing registers and draft transmittals from sheet lists or exports.
 - [revit-construction-drawings](skills/revit-construction-drawings/SKILL.md) - Compose Revit drawing sheets from approved views and title block layouts.
