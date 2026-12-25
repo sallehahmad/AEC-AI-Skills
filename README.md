@@ -1,6 +1,6 @@
 # AEC AI Skills
 
-Twenty-two independent workflows for architecture, engineering and construction. Each folder contains instructions for an AI agent. The S-curve generator, register checker, BIM quantity totals and revision comparison tools also run locally with Python 3.10 or later.
+Twenty-three independent workflows for architecture, engineering and construction. Each folder contains instructions for an AI agent. The S-curve generator, register checker, BIM quantity totals and revision comparison tools also run locally with Python 3.10 or later.
 
 ## Quick start
 
@@ -16,6 +16,7 @@ Try this with invented data. Ask the document controller to compare two rows wit
 - [revit-construction-drawings](skills/revit-construction-drawings/SKILL.md) - Compose Revit drawing sheets from approved views and title block layouts.
 - [revit-bim-auditor](skills/revit-bim-auditor/SKILL.md) - Audit Revit model data for naming, level, parameter and sheet inconsistencies.
 - [architectural-bq-generator](skills/architectural-bq-generator/SKILL.md) - Build preliminary architectural bills of quantities from dimensioned drawings or schedules.
+- [malaysia-building-review](skills/malaysia-building-review/SKILL.md) - Check Malaysian designs before layout and issue, including BOMBA access, escape routes, accessibility and local requirements. Includes a [CSV review register](skills/malaysia-building-review/assets/review.csv).
 - [malaysia-building-compliance](skills/malaysia-building-compliance/SKILL.md) - Prepare a Malaysian building review matrix for accessibility, planning or building submissions.
 - [aec-drawing-checker](skills/aec-drawing-checker/SKILL.md) - Review coordinated drawing sets for broken references, dimension conflicts and omissions.
 - [revit-mcp-workflow](skills/revit-mcp-workflow/SKILL.md) - Plan and execute authorized Revit operations through available model connectors.
