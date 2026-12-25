@@ -1,6 +1,6 @@
 # AEC AI Skills
 
-Eleven independent workflows for architecture, engineering and construction. Each folder contains instructions for an AI agent. The S-curve generator and register checker also run locally with Python 3.10 or later.
+Twenty-one independent workflows for architecture, engineering and construction. Each folder contains instructions for an AI agent. The S-curve generator, register checker, BIM quantity totals and revision comparison tools also run locally with Python 3.10 or later.
 
 ## Quick start
 
@@ -22,3 +22,18 @@ Try this with invented data. Ask the document controller to compare two rows wit
 - [architectural-tender-assistant](skills/architectural-tender-assistant/SKILL.md) - Assemble tender indexes, scope schedules and clarification logs from supplied documents.
 - [wtp-design-coordinator](skills/wtp-design-coordinator/SKILL.md) - Coordinate water treatment plant layouts and drawing interfaces across disciplines.
 - [architectural-schematic-design](skills/architectural-schematic-design/SKILL.md) - Develop schematic layout alternatives and reconcile room programs with area limits.
+
+## BIM workflows
+
+Each of these ten skills includes a CSV template. The quantity and comparison tools work on exported CSV data. Live modelling and geometric checks require compatible software and project inputs.
+
+- [revit-cad-to-bim](skills/revit-cad-to-bim/SKILL.md) - Convert DWG plans into native Revit elements using verified layer mappings and control points.
+- [revit-family-creator](skills/revit-family-creator/SKILL.md) - Build or revise parametric Revit families with hosting, formulas and type flex tests.
+- [bim-coordinator](skills/bim-coordinator/SKILL.md) - Federate discipline models and track cross-team interface decisions through verification.
+- [bim-clash-detection](skills/bim-clash-detection/SKILL.md) - Define clash tests or triage exported hard collisions, clearance infringements and duplicate hits.
+- [revit-architectural-modelling](skills/revit-architectural-modelling/SKILL.md) - Create native Revit building elements and rooms from approved plans, sections and schedules.
+- [bim-quantity-takeoff](skills/bim-quantity-takeoff/SKILL.md) - Measure and reconcile model quantities by work item, unit, location and measurement rule.
+- [bim-execution-plan](skills/bim-execution-plan/SKILL.md) - Draft a project BEP with responsibility assignments, task delivery plans and a consolidated MIDP.
+- [bim-plant-modelling](skills/bim-plant-modelling/SKILL.md) - Model process equipment, nozzles and pipe interfaces from approved plant layouts, P&IDs and vendor data.
+- [bim-model-comparison](skills/bim-model-comparison/SKILL.md) - Compare two model revisions by persistent element identity and report property or geometry changes.
+- [bim-4d-planning](skills/bim-4d-planning/SKILL.md) - Link model objects to programme activities and check sequence, coverage and time-based visibility.
