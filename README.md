@@ -1,6 +1,6 @@
 # AEC AI Skills
 
-Twenty-one independent workflows for architecture, engineering and construction. Each folder contains instructions for an AI agent. The S-curve generator, register checker, BIM quantity totals and revision comparison tools also run locally with Python 3.10 or later.
+Twenty-two independent workflows for architecture, engineering and construction. Each folder contains instructions for an AI agent. The S-curve generator, register checker, BIM quantity totals and revision comparison tools also run locally with Python 3.10 or later.
 
 ## Quick start
 
@@ -23,9 +23,22 @@ Try this with invented data. Ask the document controller to compare two rows wit
 - [wtp-design-coordinator](skills/wtp-design-coordinator/SKILL.md) - Coordinate water treatment plant layouts and drawing interfaces across disciplines.
 - [architectural-schematic-design](skills/architectural-schematic-design/SKILL.md) - Develop schematic layout alternatives and reconcile room programs with area limits.
 
+## Revit to CAD
+
+[Layered DWG export](skills/revit-cad-export/SKILL.md) includes a pyRevit button, 39 editable category and line style rules, and a DXF colour checker. The button awaits live Revit testing.
+
+| Drawing element | CAD layer | AutoCAD colour |
+| --- | --- | --- |
+| Cut wall | A-WALL-CUT | Red (1) |
+| Projected wall | A-WALL | Green (3) |
+| Door | A-DOOR | Yellow (2) |
+| Window | A-WIND | Cyan (4) |
+| Structural column | S-COLS | Blue (5) |
+| Cut structural column | S-COLS-CUT | Magenta (6) |
+
 ## BIM workflows
 
-Each of these ten skills includes a CSV template. The quantity and comparison tools work on exported CSV data. Live modelling and geometric checks require compatible software and project inputs.
+Each of these skills includes a CSV template. The quantity and comparison tools work on exported CSV data. Live modelling and geometric checks require compatible software and project inputs.
 
 - [revit-cad-to-bim](skills/revit-cad-to-bim/SKILL.md) - Convert DWG plans into native Revit elements using verified layer mappings and control points.
 - [revit-family-creator](skills/revit-family-creator/SKILL.md) - Build or revise parametric Revit families with hosting, formulas and type flex tests.

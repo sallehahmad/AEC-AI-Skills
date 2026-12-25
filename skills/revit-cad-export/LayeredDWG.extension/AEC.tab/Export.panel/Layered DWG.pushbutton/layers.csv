@@ -1,0 +1,40 @@
+category,subcategory,layer,aci,cut_layer,cut_aci
+Walls,,A-WALL,3,A-WALL-CUT,1
+Doors,,A-DOOR,2,A-DOOR-CUT,30
+Windows,,A-WIND,4,A-WIND-CUT,140
+Floors,,A-FLOR,8,A-FLOR-CUT,9
+Roofs,,A-ROOF,34,A-ROOF-CUT,32
+Ceilings,,A-CLNG,253,A-CLNG-CUT,252
+Stairs,,A-STRS,41,A-STRS-CUT,40
+Railings,,A-RAIL,42,A-RAIL-CUT,43
+Curtain Panels,,A-GLAZ,131,A-GLAZ-CUT,132
+Curtain Wall Mullions,,A-MULL,133,A-MULL-CUT,134
+Furniture,,A-FURN,250,,
+Casework,,A-CASE,251,A-CASE-CUT,254
+Columns,,A-COLS,11,A-COLS-CUT,12
+Structural Columns,,S-COLS,5,S-COLS-CUT,6
+Structural Framing,,S-BEAM,151,S-BEAM-CUT,150
+Structural Foundations,,S-FNDN,152,S-FNDN-CUT,153
+Structural Rebar,,S-REBR,154,,
+Pipes,,P-PIPE,94,P-PIPE-CUT,96
+Pipe Fittings,,P-FITT,93,,
+Plumbing Fixtures,,P-FIXT,92,,
+Ducts,,M-DUCT,160,M-DUCT-CUT,161
+Duct Fittings,,M-FITT,162,,
+Mechanical Equipment,,M-EQPM,163,,
+Electrical Equipment,,E-EQPM,50,,
+Lighting Fixtures,,E-LITE,51,,
+Cable Trays,,E-TRAY,52,,
+Conduits,,E-COND,53,,
+Toposolid,,C-TOPO,82,C-TOPO-CUT,83
+Grids,,G-GRID,10,,
+Levels,,G-LEVL,20,,
+Dimensions,,G-DIMS,7,,
+Text Notes,,G-TEXT,255,,
+Room Tags,,A-ROOM-TAGS,210,,
+Door Tags,,A-DOOR-TAGS,211,,
+Window Tags,,A-WIND-TAGS,212,,
+Title Blocks,,G-TTLB,240,,
+Lines,,G-LINE,248,,
+Lines,Hidden Lines,G-HIDN,249,,
+Lines,Centerline,G-CNTR,241,,
