@@ -1,0 +1,3 @@
+rule_id,area,rule,rule_source,model,element_key,category,observed,expected,affected_count,severity,verification,status
+L-01,Levels,No two levels within 10 mm,Invented BEP 5.2,Demo-ARC.rvt,Level 2 / L2 FFL,Levels,5 mm apart,More than 10 mm,2,High,List elements hosted on each level,Open
+P-03,Parameters,Door fire rating is filled in,Invented BEP 7.1,Demo-ARC.rvt,See attached list,Doors,Blank,Value from door schedule,14,High,Compare with schedule rev B,Open

@@ -1,0 +1,5 @@
+option,level,zone,room,quantity,net_area_each_m2,net_area_total_m2,occupants,daylight,required_neighbours,status
+A,Ground,Public,Reception,1,30,30,6,Preferred,Meeting room,Met
+A,Ground,Public,Meeting room,2,18,36,8,Preferred,Reception,Met
+A,First,Staff,Open office,1,180,180,30,Required,Pantry,Met
+A,First,Staff,Pantry,1,14,14,6,Preferred,Open office,Compromise - across corridor

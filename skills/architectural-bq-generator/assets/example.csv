@@ -1,0 +1,7 @@
+item,location,description,unit,count,length_m,width_m,height_m,deduction,source
+W1,Bedroom 1,150 mm blockwork wall,m2,1,6.00,,3.00,2.00,A-101 rev C grid B
+W1,Bedroom 2,150 mm blockwork wall,m2,2,4.25,,3.00,1.80,A-101 rev C grid C
+P1,Bedroom 1,Plaster to internal wall face,m2,1,5.85,,2.85,2.00,A-101 rev C grid B
+S1,Living,Timber skirting,m,1,14.60,,,0.90,A-101 rev C
+D1,Ground floor,Single flush door type D1,nr,5,,,,,Door schedule rev B
+C1,Apron,Concrete apron,m3,1,12.00,1.20,0.10,,A-110 rev A

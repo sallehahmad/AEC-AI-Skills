@@ -1,0 +1,3 @@
+test,model_a,uid_a,model_b,uid_b,zone,rule,measured_mm,required_mm,viewpoint,priority,status
+Pipe vs beam,Demo-MEP.rvt,uid-2201,Demo-STR.rvt,uid-0310,Zone B,Hard,-60,0,VP-014,2,Open
+Panel access,Demo-ELE.rvt,uid-4105,Demo-ARC.rvt,uid-0912,Plant room,Clearance,925,1000,VP-021,2,Open

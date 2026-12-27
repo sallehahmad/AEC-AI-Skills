@@ -1,0 +1,3 @@
+requirement_id,deliverable,task_team,author,checker,acceptor,milestone,due,dependency,format,acceptance_test,status
+IR-001,Architectural model for coordination,Architecture,Architect,BIM coordinator,Lead consultant,Schematic design,2027-02-26,Survey control confirmed,RVT and IFC,Opens on the agreed origin with no missing links,Proposed
+IR-002,Structural model for coordination,Structure,Structural engineer,BIM coordinator,Lead consultant,Schematic design,2027-03-05,IR-001,RVT and IFC,Grids and levels match IR-001,Proposed

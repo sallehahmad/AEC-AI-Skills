@@ -3,7 +3,11 @@ import csv
 from pathlib import Path
 import sys
 
-import ezdxf
+try:
+    import ezdxf
+except ImportError:
+    print("This audit needs the ezdxf package. Run: python -m pip install ezdxf", file=sys.stderr)
+    sys.exit(2)
 
 button = Path(__file__).parent / "LayeredDWG.extension/AEC.tab/Export.panel/Layered DWG.pushbutton"
 sys.path.insert(0, str(button))
@@ -35,6 +39,9 @@ def audit(doc):
 
 
 if __name__ == "__main__":
+    if len(sys.argv) != 2:
+        print("Usage: python audit.py drawing.dxf", file=sys.stderr)
+        sys.exit(2)
     writer = csv.writer(sys.stdout, lineterminator="\n")
     writer.writerow(["space", "handle", "type", "layer", "expected_aci", "result"])
     count = findings = 0

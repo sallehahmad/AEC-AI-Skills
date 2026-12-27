@@ -1,0 +1,3 @@
+family,type,host,parameter,spec,scope,formula,test_value,observed,result
+Demo_Window,W1,Wall,Width,Length,Type,,600 mm,600 mm,Pass
+Demo_Window,W1,Wall,Side Margin,Length,Type,(Width - Opening Width) / 2,0 mm,0 mm,Review - frame needs clearance

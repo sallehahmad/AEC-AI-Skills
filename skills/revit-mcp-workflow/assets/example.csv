@@ -1,0 +1,3 @@
+batch,action,document,element_key,category,parameter,old_value,new_value,unit,blocked_by,approval,result,read_back
+1,Update,Demo-ARC.rvt,Door D01,Doors,Fire Rating,,60,min,,Approved 2027-01-08,Committed,60
+1,Skip,Demo-ARC.rvt,Door D02,Doors,Fire Rating,30,60,min,Owned by another user,Approved 2027-01-08,Skipped,30

@@ -5,6 +5,8 @@ description: Use automatically alongside design and drafting whenever preparing,
 
 # Malaysian building design review
 
+This is a preliminary aid. It does not replace review by the PSP, a Professional Engineer (PE), BOMBA or the local authority.
+
 Run a first check before laying out the design and a second on the actual revised output. Keep producing the requested drawing within scope. For a limited edit, check the change and its dependencies and state what was outside review. For a new design screen all rows in [the drawing matrix](references/checks.md). Use the user's language.
 
 ## Establish the basis
@@ -18,7 +20,7 @@ Run a first check before laying out the design and a second on the actual revise
 
 Inspect model geometry and plotted views including legends, dimensions, notes and schedules. Check units, phases, links, scale and revision. Prefer measured geometry cross-checked against dimensions. For scaled PDFs calibrate each viewport against independent known dimensions in both axes. Never derive a pass from an uncalibrated image, text extraction alone or a nominal family size. Record mismatches. Recheck affected sheets after changes, including legibility and clipped annotations.
 
-Use [the register](assets/review.csv) or equivalent inline table. One finding per location and test. Include scope, basis, assumptions, checks completed and exclusions. Show inputs, working, required value, observed value and margin in consistent units. Identify exact sheet/grid/element and corrective action, responsible discipline and evidence needed to close. Prioritise immediate life safety, submission blockers, then coordination. Flag urgent concerns even on HOLD.
+Use [the register](assets/review.csv) or equivalent inline table. See [an invented example](assets/example.csv) with one PASS, one FAIL and one HOLD. One finding per location and test. Include scope, basis, assumptions, checks completed and exclusions. Show inputs, working, required value, observed value and margin in consistent units. Identify exact sheet/grid/element and corrective action, responsible discipline and evidence needed to close. Prioritise immediate life safety, submission blockers, then coordination. Flag urgent concerns even on HOLD.
 
 - PASS only for a specific verified test with applicable source and drawing evidence.
 - FAIL only for a demonstrated breach of a verified criterion. Identify procedural failures separately.

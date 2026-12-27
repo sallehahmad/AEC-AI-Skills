@@ -1,6 +1,6 @@
 ---
 name: bim-model-comparison
-description: Compare two model revisions by persistent element identity and report property or geometry changes.
+description: Compare two model revisions by persistent element identity and report type, level or position changes. Use when asked what changed between two Revit or IFC issues, to find moved, added or missing elements, or to check a consultant's new model revision.
 ---
 
 # BIM Model Comparison
@@ -26,6 +26,23 @@ Discard output if the command fails. The 2 mm example is illustrative.
 ## Verify and report
 
 Reconcile baseline count to retained plus missing and current count to retained plus added. Check shape, rotation, host and parameter changes separately when available. Trace consequential changes to sheets, quantities and open issues.
+
+## Checks and stop points
+
+Try the tool with the two invented exports:
+
+```sh
+python scripts/compare.py assets/before.csv assets/after.csv 2
+```
+
+| Pattern | Check first |
+| --- | --- |
+| Every element moved by the same distance | Shared coordinates or export origin |
+| Everything missing and added | IDs regenerated, or a different export route |
+| One category missing | Export filter, phase, workset or view range |
+| Type changed on many elements | Type renamed rather than replaced |
+
+Hold the comparison if the two exports use different units, scopes or ID types.
 
 **Example**
 

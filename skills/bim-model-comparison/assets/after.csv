@@ -1,0 +1,4 @@
+model_instance,uid,type,level,x_mm,y_mm,z_mm
+Demo-ARC.rvt,uid-0912,Demo 150 mm block,Level 1,0,0,0
+Demo-ARC.rvt,uid-1201,Demo door 1000,Level 1,1650,0,0
+Demo-ARC.rvt,uid-1203,Demo door 900,Level 1,6000,0,0

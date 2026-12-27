@@ -1,0 +1,3 @@
+source,revision,layer,entity,level,location_line,target_type,source_handle,revit_uid,status
+Demo-plan.dwg,C,A-WALL,LINE,Level 1,Core centreline,Demo 150 mm block,2F1,uid-0912,Created
+Demo-plan.dwg,C,A-WALL,LINE,Level 1,TBC,TBC,2F7,None,HOLD - may be a kerb

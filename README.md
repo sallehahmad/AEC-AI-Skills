@@ -1,53 +1,131 @@
 # AEC AI Skills
 
-Twenty-three independent workflows for architecture, engineering and construction. Each folder contains instructions for an AI agent. The S-curve generator, register checker, BIM quantity totals and revision comparison tools also run locally with Python 3.10 or later.
+Practical AI agent skills for **architects, BIM coordinators and design teams in Malaysia**. Each skill is a folder of instructions, templates and, where useful, a small Python tool. Use them with Claude Code or any agent that can read a `SKILL.md` file.
 
-## Quick start
+There are 20 skills. Start with these three.
 
-Copy one folder from skills into the agent's skills directory, or ask the agent to read its SKILL.md. Supply the relevant inputs separately. Keep working documents outside this repository. Model actions require a compatible connection and permission to edit.
+| Skill | What it does for you |
+| --- | --- |
+| [Malaysia building review](skills/malaysia-building-review/SKILL.md) | Checks drawings against UBBL/UKBS, BOMBA, accessibility and local authority (PBT) requirements. It starts from the official sources for the project's state and marks each check **PASS**, **FAIL**, **HOLD** or **N/A**. If the legal source or the evidence is missing, the answer is HOLD, not a guess. |
+| [Drawing checker](skills/aec-drawing-checker/SKILL.md) | Finds broken callouts, dimension conflicts, schedule mismatches and omissions before a set is issued. |
+| [BQ generator](skills/architectural-bq-generator/SKILL.md) | Builds preliminary quantities with the working, deduction and drawing source shown for every item. |
 
-Try this with invented data. Ask the document controller to compare two rows with the same drawing number and revision but different titles. Expect a conflict and a hold on both rows.
+> [!IMPORTANT]
+> These skills are preliminary aids. They do not certify compliance and do not replace review by the Principal Submitting Person (PSP), a Professional Engineer (PE), BOMBA or the local authority. By-laws differ between states and change over time. Check every result against the current official source before you rely on it.
 
-## Choose a workflow
+## Try it in 30 seconds
 
-- [aec-project-manager](skills/aec-project-manager/SKILL.md) - Build work programmes, two-week lookaheads, recovery options, S-curves, cost forecasts and client reports.
+You need Python 3.10 or later. Nothing else has to be installed. The sample data is invented. Download this repository with **Code > Download ZIP**, unzip it, open a terminal in the unzipped folder, then run:
 
-- [aec-document-controller](skills/aec-document-controller/SKILL.md) - Prepare drawing registers and draft transmittals from sheet lists or exports.
-- [revit-construction-drawings](skills/revit-construction-drawings/SKILL.md) - Compose Revit drawing sheets from approved views and title block layouts.
-- [revit-bim-auditor](skills/revit-bim-auditor/SKILL.md) - Audit Revit model data for naming, level, parameter and sheet inconsistencies.
-- [architectural-bq-generator](skills/architectural-bq-generator/SKILL.md) - Build preliminary architectural bills of quantities from dimensioned drawings or schedules.
-- [malaysia-building-review](skills/malaysia-building-review/SKILL.md) - Check Malaysian designs before layout and issue, including BOMBA access, escape routes, accessibility and local requirements. Includes a [CSV review register](skills/malaysia-building-review/assets/review.csv).
-- [malaysia-building-compliance](skills/malaysia-building-compliance/SKILL.md) - Prepare a Malaysian building review matrix for accessibility, planning or building submissions.
-- [aec-drawing-checker](skills/aec-drawing-checker/SKILL.md) - Review coordinated drawing sets for broken references, dimension conflicts and omissions.
-- [revit-mcp-workflow](skills/revit-mcp-workflow/SKILL.md) - Plan and execute authorized Revit operations through available model connectors.
-- [architectural-tender-assistant](skills/architectural-tender-assistant/SKILL.md) - Assemble tender indexes, scope schedules and clarification logs from supplied documents.
-- [wtp-design-coordinator](skills/wtp-design-coordinator/SKILL.md) - Coordinate water treatment plant layouts and drawing interfaces across disciplines.
-- [architectural-schematic-design](skills/architectural-schematic-design/SKILL.md) - Develop schematic layout alternatives and reconcile room programs with area limits.
+```sh
+cd skills/aec-drawing-checker
+python scripts/check_references.py assets/index.csv assets/callouts.csv
+```
 
-## Revit to CAD
+Actual output:
 
-[Layered DWG export](skills/revit-cad-export/SKILL.md) includes a pyRevit button, 39 editable category and line style rules, and a DXF colour checker. The button awaits live Revit testing.
+```text
+callout line 3: A-101 at Grid D/1 -> 4/A-501: detail not found on target sheet
+callout line 5: A-301 at Grid A -> 1/A-502: target sheet not in index
+note: 2/A-501 is never called up
+callouts 4, findings 2, notes 1
+```
 
-| Drawing element | CAD layer | AutoCAD colour |
+One callout to a detail that does not exist, one to a sheet that is not in the set, and one detail nobody refers to, all found before issue.
+
+### What a building review looks like
+
+Shortened from the [invented example register](skills/malaysia-building-review/assets/example.csv):
+
+| Check | Required | Observed | Margin | Status |
+| --- | --- | --- | --- | --- |
+| Front setback, planning condition 6 | min 6.00 m | 6.15 m | +0.15 m | PASS |
+| Plinth coverage, planning condition 4 | max 60.0% | 62.5% | -2.5 points | FAIL |
+| Fire appliance access at gate, model by-law 140(3) | min 6.00 m | 5.70 m | -0.30 m | HOLD: state adoption not verified |
+
+### What the quantities look like
+
+Taken from the [invented dimension sheet](skills/architectural-bq-generator/assets/example.csv):
+
+| Item | Location | Calculation | Gross | Deduction | Net |
+| --- | --- | --- | --- | --- | --- |
+| W1 blockwork wall | Bedroom 1 | 1 x 6.00 x 3.00 | 18.00 m2 | 2.00 m2 | 16.00 m2 |
+| W1 blockwork wall | Bedroom 2 | 2 x 4.25 x 3.00 | 25.50 m2 | 1.80 m2 | 23.70 m2 |
+| **W1 total** | | | | | **39.70 m2** |
+
+## Install a skill
+
+Copy the folder you want into your agent's skills directory. For Claude Code this is `~/.claude/skills/` for all projects, or `.claude/skills/` inside one project. Then ask in plain language, for example:
+
+- "Check the section and detail callouts in this drawing set."
+- "Review this ground floor plan for a clinic in Selangor before we submit."
+- "Take off the wall and finishes quantities from these drawings."
+
+With another agent, ask it to read the `SKILL.md` file. Keep project files and client data outside this repository. Live Revit work also needs a model connection and permission to edit.
+
+## All skills
+
+**Tool** means a Python script is included and tested. The others are written instructions with CSV templates. Their results depend on the agent, the inputs and your review.
+
+### Malaysian submissions
+
+| Skill | Purpose | Tool |
 | --- | --- | --- |
-| Cut wall | A-WALL-CUT | Red (1) |
-| Projected wall | A-WALL | Green (3) |
-| Door | A-DOOR | Yellow (2) |
-| Window | A-WIND | Cyan (4) |
-| Structural column | S-COLS | Blue (5) |
-| Cut structural column | S-COLS-CUT | Magenta (6) |
+| [malaysia-building-review](skills/malaysia-building-review/SKILL.md) | Check drawings from concept to issue | |
+| [malaysia-building-compliance](skills/malaysia-building-compliance/SKILL.md) | List what applies to a submission and what evidence is missing | |
 
-## BIM workflows
+### Design, documents and tender
 
-Each of these skills includes a CSV template. The quantity and comparison tools work on exported CSV data. Live modelling and geometric checks require compatible software and project inputs.
+| Skill | Purpose | Tool |
+| --- | --- | --- |
+| [aec-drawing-checker](skills/aec-drawing-checker/SKILL.md) | Broken callouts, dimension conflicts and schedule mismatches | Yes |
+| [architectural-bq-generator](skills/architectural-bq-generator/SKILL.md) | Preliminary quantities with the working shown | Yes |
+| [architectural-schematic-design](skills/architectural-schematic-design/SKILL.md) | Layout options and area reconciliation | |
+| [architectural-tender-assistant](skills/architectural-tender-assistant/SKILL.md) | Tender index, scope interfaces and clarifications | |
 
-- [revit-cad-to-bim](skills/revit-cad-to-bim/SKILL.md) - Convert DWG plans into native Revit elements using verified layer mappings and control points.
-- [revit-family-creator](skills/revit-family-creator/SKILL.md) - Build or revise parametric Revit families with hosting, formulas and type flex tests.
-- [bim-coordinator](skills/bim-coordinator/SKILL.md) - Federate discipline models and track cross-team interface decisions through verification.
-- [bim-clash-detection](skills/bim-clash-detection/SKILL.md) - Define clash tests or triage exported hard collisions, clearance infringements and duplicate hits.
-- [revit-architectural-modelling](skills/revit-architectural-modelling/SKILL.md) - Create native Revit building elements and rooms from approved plans, sections and schedules.
-- [bim-quantity-takeoff](skills/bim-quantity-takeoff/SKILL.md) - Measure and reconcile model quantities by work item, unit, location and measurement rule.
-- [bim-execution-plan](skills/bim-execution-plan/SKILL.md) - Draft a project BEP with responsibility assignments, task delivery plans and a consolidated MIDP.
-- [bim-plant-modelling](skills/bim-plant-modelling/SKILL.md) - Model process equipment, nozzles and pipe interfaces from approved plant layouts, P&IDs and vendor data.
-- [bim-model-comparison](skills/bim-model-comparison/SKILL.md) - Compare two model revisions by persistent element identity and report property or geometry changes.
-- [bim-4d-planning](skills/bim-4d-planning/SKILL.md) - Link model objects to programme activities and check sequence, coverage and time-based visibility.
+### Revit
+
+| Skill | Purpose | Tool |
+| --- | --- | --- |
+| [revit-architectural-modelling](skills/revit-architectural-modelling/SKILL.md) | Native building elements from approved drawings | |
+| [revit-cad-to-bim](skills/revit-cad-to-bim/SKILL.md) | DWG plans to Revit elements | |
+| [revit-family-creator](skills/revit-family-creator/SKILL.md) | Parametric families and flex tests | |
+| [revit-construction-drawings](skills/revit-construction-drawings/SKILL.md) | Sheet planning, view placement and print checks | |
+| [revit-bim-auditor](skills/revit-bim-auditor/SKILL.md) | Read-only model audit | |
+| [revit-mcp-workflow](skills/revit-mcp-workflow/SKILL.md) | Safe changes through a live model connection | |
+| [revit-cad-export](skills/revit-cad-export/SKILL.md) | DWG export with a CAD layer and colour standard | DXF audit only |
+
+### BIM management
+
+| Skill | Purpose | Tool |
+| --- | --- | --- |
+| [bim-execution-plan](skills/bim-execution-plan/SKILL.md) | BEP, TIDP and MIDP drafts | |
+| [bim-coordinator](skills/bim-coordinator/SKILL.md) | Federation and issue tracking | |
+| [bim-clash-detection](skills/bim-clash-detection/SKILL.md) | Clash tests and triage | |
+| [bim-model-comparison](skills/bim-model-comparison/SKILL.md) | Changes between two exported revisions | Yes |
+| [bim-quantity-takeoff](skills/bim-quantity-takeoff/SKILL.md) | Totals from exported model quantities | Yes |
+| [bim-plant-modelling](skills/bim-plant-modelling/SKILL.md) | Equipment, nozzles and pipework from P&IDs and vendor data | |
+| [bim-4d-planning](skills/bim-4d-planning/SKILL.md) | Link model elements to the programme | |
+
+## Known limits
+
+- **The Layered DWG pyRevit button is untested in live Revit.** Its Python files compile, and the DXF audit is tested on generated files. Try the button on a detached copy first, and please report the Revit version and result.
+- The callout and quantity tools check only what has been transcribed into the CSV files. They do not read drawings themselves.
+- The Malaysian source list is a research snapshot from 25 December 2026. The review skill tells the agent to open the official source again for each project.
+
+## Tests
+
+The DXF audit is the only tool that needs an extra package.
+
+```sh
+python -m pip install -r requirements.txt
+python -m unittest discover -s tests -v
+```
+
+## Contributing
+
+Open an issue with the skill name, what you asked, what happened and what you expected. Use invented data. Do not post client drawings, prices or personal details. Corrections to Malaysian references are especially welcome with a link to the official source.
+
+## Licence
+
+[MIT](LICENSE)

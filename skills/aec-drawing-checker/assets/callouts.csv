@@ -1,0 +1,5 @@
+source_sheet,location,target_detail,target_sheet
+A-101,Grid B/3,1,A-301
+A-101,Grid D/1,4,A-501
+A-301,Roof edge,1,A-501
+A-301,Grid A,1,A-502

@@ -1,0 +1,3 @@
+tag,source_revision,nozzle,service,line_id,datum,elevation,orientation,model_uid,interface_owner,status
+P-01A,Demo vendor rev 0,N1,Suction,L-101,Project datum,+12.700 m,East,uid-5001,Mechanical lead,Provisional
+P-01A,Demo vendor rev 0,N2,Discharge,L-102,Project datum,+12.975 m,Vertical,uid-5001,Mechanical lead,HOLD

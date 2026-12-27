@@ -1,6 +1,6 @@
 ---
 name: bim-quantity-takeoff
-description: Measure and reconcile model quantities by work item, unit, location and measurement rule.
+description: Measure and reconcile model quantities by work item, unit, location and measurement rule. Use when asked for quantities from a Revit or IFC model, a check of a Revit schedule against a BQ, or totals from an exported element list.
 ---
 
 # BIM Quantity Takeoff
@@ -26,6 +26,23 @@ Discard output if the command fails.
 ## Verify and report
 
 Reconcile a sample against dimensions and compare subtotals to the source schedule. Explain residual differences by item and zone. Round only for presentation and retain the source revision with the report.
+
+## Checks and stop points
+
+Try the tool with the invented export:
+
+```sh
+python scripts/total.py assets/example.csv
+```
+
+| Difference between model and bill | Check first |
+| --- | --- |
+| Model is higher | Demolished or temporary elements, duplicates, both parts and parent counted |
+| Model is lower | Unmodelled items, closed worksets, unloaded links, hidden design options |
+| Area differs slightly | Opening deductions, wall joins, centreline or face measurement |
+| Volume differs by a factor | Feet and metres mixed |
+
+Hold an item when its measurement rule is unknown. A quantity read from the model is only as complete as the model.
 
 **Example**
 

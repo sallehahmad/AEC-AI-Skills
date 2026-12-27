@@ -1,0 +1,3 @@
+zone,source,revision,level,phase,category,type,host,uid,check,status
+Zone A,A-101,C,Level 1,New construction,Walls,Demo 150 mm block,None,uid-0912,Core faces match grid B,Checked
+Zone A,A-101,C,Level 1,New construction,Doors,Demo flush 900 x 2100,uid-0912,uid-1201,Swing matches plan,Open

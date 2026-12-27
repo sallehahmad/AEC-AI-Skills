@@ -1,0 +1,5 @@
+model_instance,uid,item,zone,unit,quantity
+Demo-ARC.rvt,uid-0912,W1 Blockwork wall,Zone A,m2,16.00
+Demo-ARC.rvt,uid-0913,W1 Blockwork wall,Zone A,m2,23.70
+Demo-ARC.rvt,uid-0914,W1 Blockwork wall,Zone B,m2,12.50
+Demo-ARC.rvt,uid-1201,D1 Flush door,Zone A,nr,1

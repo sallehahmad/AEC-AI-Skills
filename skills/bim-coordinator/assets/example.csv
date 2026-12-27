@@ -1,0 +1,3 @@
+issue_id,zone,model_a,revision_a,uid_a,model_b,revision_b,uid_b,owner,due,evidence,status
+CI-001,Zone B,Demo-MEP.rvt,P03,uid-2201,Demo-STR.rvt,P02,uid-0310,MEP lead,2027-01-15,Viewpoint VP-014,Agreed
+CI-002,Riser 1,Demo-ARC.rvt,P04,uid-0750,Demo-MEP.rvt,P03,uid-2330,Architect,2027-01-18,Section 3 at grid C,Open
